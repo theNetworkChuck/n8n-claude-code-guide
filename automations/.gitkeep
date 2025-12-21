@@ -1,0 +1,10 @@
+# Automations Folder
+
+This folder stores all n8n workflow JSON files.
+
+## Structure
+- N8N-claude-command.json - Master command workflow template
+- [automation-name]-[date].json - Individual automations
+
+## Usage
+All workflows here should be importable directly into n8n.
