@@ -1,0 +1,65 @@
+{
+  "name": "N8N Claude command",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": ["message"]
+      },
+      "id": "telegram-trigger-node",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [740, 380],
+      "webhookId": "REPLACE_WITH_YOUR_WEBHOOK_ID",
+      "credentials": {
+        "telegramApi": {
+          "id": "REPLACE_WITH_YOUR_TELEGRAM_CREDENTIAL_ID",
+          "name": "Telegram Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "command": "={{ $json.message.text }}"
+      },
+      "id": "n8n-commands-node",
+      "name": "N8N Commands",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [960, 380],
+      "alwaysOutputData": true
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "N8N Commands",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "1",
+  "id": "fXbmtZ6MPxP6uEpW",
+  "meta": {
+    "instanceId": "n8n.srv1159465.hstgr.cloud"
+  },
+  "tags": [
+    {
+      "createdAt": "2025-12-21T00:00:00.000Z",
+      "updatedAt": "2025-12-21T00:00:00.000Z",
+      "id": "1",
+      "name": "Automation Creation"
+    }
+  ],
+  "createdAt": "2025-12-21T00:00:00.000Z",
+  "updatedAt": "2025-12-21T00:00:00.000Z"
+}
