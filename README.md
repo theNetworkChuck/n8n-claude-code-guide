@@ -4,6 +4,28 @@
 
 **Video**: [n8n + Claude Code is OVERPOWERED](https://youtu.be/s96JeuuwLzc)
 
+## 🚀 New: Automation Command System
+
+**Build fully functional n8n workflows using Claude Code!**
+
+Quick start guides:
+- **[START HERE](START_HERE.md)** - Complete activation guide with prompt
+- **[QUICK REFERENCE](QUICK_REFERENCE.md)** - One-page cheat sheet
+- **[TERMINAL COMMANDS](TERMINAL_COMMANDS.md)** - Full command list
+
+System features:
+- 📱 **Telegram Integration** - Get approvals and suggestions remotely
+- 💻 **Local Development** - Build directly via Claude Code CLI
+- 🤖 **Automated Building** - Generate complete n8n workflows from descriptions
+- 📦 **Git Version Control** - All automations tracked and versioned
+
+**Quick activation:**
+```bash
+cd /home/user/n8n-claude-code-guide
+claude
+# Then paste the prompt from START_HERE.md
+```
+
 ---
 
 ## Table of Contents
