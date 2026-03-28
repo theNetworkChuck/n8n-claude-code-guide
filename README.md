@@ -315,6 +315,8 @@ For long-running Claude operations:
 - **NetworkChuck Academy**: [n8n Course](https://academy.networkchuck.com) | [Claude Code Course](https://academy.networkchuck.com)
 - **Claude Code Docs**: [Official Documentation](https://docs.anthropic.com/claude-code)
 - **n8n Docs**: [SSH Node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.ssh/)
+- **Claude Code Tools**:
+  - [claude-dash](https://github.com/krabat-l/claude-dash) - Real-time statusline for Claude Code showing context, cost, quota, cache, tools, and git status
 - **Previous Videos**:
   - [n8n Part 1](https://youtu.be/ONgECvZNI3o) - Getting Started with n8n
   - [n8n Part 2](https://youtu.be/budTmdQfXYU) - n8n Now Runs My ENTIRE Homelab (Terry)
